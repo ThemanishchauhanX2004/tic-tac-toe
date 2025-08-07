@@ -1,0 +1,104 @@
+body {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background-color: #71a0ff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 320px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+    
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 90px;
+  height: 90px;
+  font-size: 36px;
+  font-weight: bold;
+  border: none;
+  background-color: #e1dfdf;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s ease;
+}
+
+.box:hover {
+  background-color: #d4e4ff;
+  transform: scale(1.05);
+}
+
+.box:disabled {
+  background-color: #e4e4e4;
+  color: #888;
+  cursor: not-allowed;
+}
+.reset {
+ 
+justify-content: center;
+align-items: center;
+  padding: 8px 16px;
+  border: none;
+  background-color: #71a0ff;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.reset:hover {
+  background-color: #ff4081;
+}
+
+
+.selector {
+  margin: 20px 0;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  gap: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.selector label {
+  font-weight: bold;
+}
+
+.selector select {
+  padding: 6px 12px;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+  background-color: #f1f1f1;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.selector select:hover {
+  background-color: #e0ffe0;
+  border-color: #388e3c;
+}
